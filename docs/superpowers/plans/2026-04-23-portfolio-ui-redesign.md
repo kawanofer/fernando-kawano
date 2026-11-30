@@ -752,7 +752,7 @@ export default function AboutMe() {
         >
           <Image
             className="bg-secondary rounded-full"
-            src="/kawano.png"
+            src="/linkedin_final.png"
             alt="Fernando Kawano picture"
             width={290}
             height={290}

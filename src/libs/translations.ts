@@ -22,13 +22,13 @@ export const translations = {
     // About Me Section
     'about.title': 'About me',
     'about.paragraph1':
-      'Senior Front-End Engineer with 10+ years delivering scalable, user-focused digital products across SaaS, Finance, and Agribusiness.',
+      'As a Senior Frontend Engineer with over 10 years of experience, I specialize in engineering resilient, high-performance web applications using React, Next.js, and TypeScript.',
     'about.paragraph2':
-      'Shipped production interfaces serving 1M+ users, including high-traffic ecosystems, enterprise ECM platforms managing over 1 million documents, and real-time partner integration systems for a US-based SaaS company.',
+      "Throughout my career—spanning US-based SaaS platforms like Kenect, high-traffic enterprise solutions for 1M+ users at Lello Condomínios, and complex financial back-office systems at Maitha- I have focused on building scalable component-based architectures, robust state management patterns, and strict web accessibility standards.",
     'about.paragraph3':
-      'Deep expertise in React, TypeScript, Next.js, Redux, Node.js, and NestJS.',
+      'I bridge deep technical execution with product-minded thinking, ensuring that every interface we ship reduces operational friction, optimizes performance, and scales seamlessly.',
     'about.paragraph4':
-      'Proven ability to establish code quality standards, lead design system architecture, and drive front-end modernization at scale. Experienced in cross-functional remote teams in international environments.',
+      "Let's connect if you're looking for a senior engineer dedicated to clean architecture, high code quality, and exceptional user experiences.",
     'about.languages.english': 'English',
     'about.languages.portuguese': 'Portuguese (Brazil)',
     'about.languages.level.native': 'Native',
@@ -164,13 +164,13 @@ export const translations = {
     // About Me Section
     'about.title': 'Sobre mim',
     'about.paragraph1':
-      'Engenheiro Front-End Sênior com mais de 10 anos entregando produtos digitais escaláveis e centrados no usuário em SaaS, Finanças e Agronegócio.',
+      'Como Engenheiro Front-End Sênior com mais de 10 anos de experiência, sou especializado em desenvolver aplicações web resilientes e de alta performance usando React, Next.js e TypeScript.',
     'about.paragraph2':
-      'Entreguei interfaces em produção servindo mais de 1 milhão de usuários, incluindo ecossistemas de alto tráfego, plataformas ECM empresariais com mais de 1 milhão de documentos e sistemas de integração em tempo real para uma empresa SaaS americana.',
+      'Ao longo da minha carreira—passando por plataformas SaaS americanas como a Kenect, soluções corporativas de alto tráfego para mais de 1 milhão de usuários na Lello Condomínios, e sistemas financeiros complexos de back-office na Maitha- tenho focado em construir arquiteturas escaláveis baseadas em componentes, padrões robustos de gerenciamento de estado e rigorosos padrões de acessibilidade web.',
     'about.paragraph3':
-      'Profunda expertise em React, TypeScript, Next.js, Redux, Node.js e NestJS.',
+      'Conecto a execução técnica profunda com uma mentalidade orientada a produto, garantindo que cada interface entregue reduza atrito operacional, otimize performance e escale sem problemas.',
     'about.paragraph4':
-      'Capacidade comprovada de estabelecer padrões de qualidade de código, liderar arquitetura de design systems e conduzir a modernização front-end em escala. Experiente em equipes remotas multifuncionais em ambientes internacionais.',
+      'Vamos nos conectar se você está buscando um engenheiro sênior dedicado a arquitetura limpa, alta qualidade de código e experiências de usuário excepcionais.',
     'about.languages.english': 'Inglês',
     'about.languages.portuguese': 'Português (Brasil)',
     'about.languages.level.native': 'Nativo',

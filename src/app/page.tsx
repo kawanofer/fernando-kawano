@@ -80,7 +80,7 @@ const Home = async () => {
       },
     ],
     email: 'kawano.fer@gmail.com',
-    image: '/kawano.png',
+    image: '/linkedin_final.png',
   };
 
   return (
