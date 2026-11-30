@@ -147,7 +147,7 @@ export default function ProjectsPage() {
       githubProjectFrontend: 'https://github.com/kawanofer/fernando-kawano',
       category: 'Front-end',
     },
-        {
+    {
       title: 'App Swap to Delete',
       description: t('projects.appSwap.description'),
       technologies: [

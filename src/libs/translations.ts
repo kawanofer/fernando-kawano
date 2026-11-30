@@ -24,7 +24,7 @@ export const translations = {
     'about.paragraph1':
       'As a Senior Frontend Engineer with over 10 years of experience, I specialize in engineering resilient, high-performance web applications using React, Next.js, and TypeScript.',
     'about.paragraph2':
-      "Throughout my career—spanning US-based SaaS platforms like Kenect, high-traffic enterprise solutions for 1M+ users at Lello Condomínios, and complex financial back-office systems at Maitha- I have focused on building scalable component-based architectures, robust state management patterns, and strict web accessibility standards.",
+      'Throughout my career—spanning US-based SaaS platforms like Kenect, high-traffic enterprise solutions for 1M+ users at Lello Condomínios, and complex financial back-office systems at Maitha- I have focused on building scalable component-based architectures, robust state management patterns, and strict web accessibility standards.',
     'about.paragraph3':
       'I bridge deep technical execution with product-minded thinking, ensuring that every interface we ship reduces operational friction, optimizes performance, and scales seamlessly.',
     'about.paragraph4':
