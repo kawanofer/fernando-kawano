@@ -16,33 +16,29 @@ jest.mock('@/libs/translations', () => ({
 describe('LanguageSwitcher', () => {
   beforeEach(() => {
     jest.clearAllMocks();
-  });
-
-  it('renders both language buttons', () => {
     mockUseTranslation.mockReturnValue({
       language: 'en',
       changeLanguage: mockChangeLanguage,
     });
+  });
 
+  it('renders both language buttons', () => {
     render(<LanguageSwitcher />);
 
     expect(
-      screen.getByRole('button', { name: /english flag en/i })
+      screen.getByRole('button', { name: /switch to english/i })
     ).toBeInTheDocument();
     expect(
-      screen.getByRole('button', { name: /brazilian flag pt/i })
+      screen.getByRole('button', { name: /mudar para português/i })
     ).toBeInTheDocument();
   });
 
   it('displays English flag and text', () => {
-    mockUseTranslation.mockReturnValue({
-      language: 'en',
-      changeLanguage: mockChangeLanguage,
-    });
-
     render(<LanguageSwitcher />);
 
-    const englishButton = screen.getByRole('button', { name: /english/i });
+    const englishButton = screen.getByRole('button', {
+      name: /switch to english/i,
+    });
     expect(englishButton).toBeInTheDocument();
 
     // Check for flag image
@@ -63,7 +59,7 @@ describe('LanguageSwitcher', () => {
     render(<LanguageSwitcher />);
 
     const portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
     expect(portugueseButton).toBeInTheDocument();
 
@@ -77,18 +73,13 @@ describe('LanguageSwitcher', () => {
   });
 
   it('applies active styling to current language', () => {
-    mockUseTranslation.mockReturnValue({
-      language: 'en',
-      changeLanguage: mockChangeLanguage,
-    });
-
     render(<LanguageSwitcher />);
 
     const englishButton = screen.getByRole('button', {
-      name: /english flag en/i,
+      name: /switch to english/i,
     });
     const portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
 
     expect(englishButton).toHaveClass('bg-zinc-800');
@@ -104,10 +95,10 @@ describe('LanguageSwitcher', () => {
     render(<LanguageSwitcher />);
 
     const englishButton = screen.getByRole('button', {
-      name: /english flag en/i,
+      name: /switch to english/i,
     });
     const portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
 
     expect(portugueseButton).toHaveClass('bg-zinc-800');
@@ -122,7 +113,9 @@ describe('LanguageSwitcher', () => {
 
     render(<LanguageSwitcher />);
 
-    const englishButton = screen.getByRole('button', { name: /english/i });
+    const englishButton = screen.getByRole('button', {
+      name: /switch to english/i,
+    });
     fireEvent.click(englishButton);
 
     expect(mockChangeLanguage).toHaveBeenCalledWith('en');
@@ -130,15 +123,10 @@ describe('LanguageSwitcher', () => {
   });
 
   it('calls changeLanguage with "pt" when Portuguese button is clicked', () => {
-    mockUseTranslation.mockReturnValue({
-      language: 'en',
-      changeLanguage: mockChangeLanguage,
-    });
-
     render(<LanguageSwitcher />);
 
     const portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
     fireEvent.click(portugueseButton);
 
@@ -151,10 +139,10 @@ describe('LanguageSwitcher', () => {
 
     // Initially English is active
     let englishButton = screen.getByRole('button', {
-      name: /english flag en/i,
+      name: /switch to english/i,
     });
     let portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
 
     expect(englishButton).toHaveClass('bg-zinc-800');
@@ -171,9 +159,11 @@ describe('LanguageSwitcher', () => {
 
     rerender(<LanguageSwitcher />);
 
-    englishButton = screen.getByRole('button', { name: /english flag en/i });
+    englishButton = screen.getByRole('button', {
+      name: /switch to english/i,
+    });
     portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
 
     expect(portugueseButton).toHaveClass('bg-zinc-800');
@@ -185,9 +175,9 @@ describe('LanguageSwitcher', () => {
 
     // Check initial accessibility
     const englishButton = screen.getByRole('button', {
-      name: /english flag en/i,
+      name: /switch to english/i,
     });
-    expect(englishButton).toHaveAttribute('title', 'English');
+    expect(englishButton).toHaveAttribute('aria-pressed', 'true');
 
     // Simulate language change
     mockUseTranslation.mockReturnValue({
@@ -198,19 +188,19 @@ describe('LanguageSwitcher', () => {
     rerender(<LanguageSwitcher />);
 
     const portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
-    expect(portugueseButton).toHaveAttribute('title', 'Português (Brasil)');
+    expect(portugueseButton).toHaveAttribute('aria-pressed', 'true');
   });
 
   it('handles rapid language switching', () => {
     render(<LanguageSwitcher />);
 
     const englishButton = screen.getByRole('button', {
-      name: /english flag en/i,
+      name: /switch to english/i,
     });
     const portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
 
     // Rapid switching between languages
@@ -220,7 +210,6 @@ describe('LanguageSwitcher', () => {
 
     expect(mockChangeLanguage).toHaveBeenCalledWith('pt');
     expect(mockChangeLanguage).toHaveBeenCalledWith('en');
-    expect(mockChangeLanguage).toHaveBeenCalledWith('pt');
     expect(mockChangeLanguage).toHaveBeenCalledTimes(3);
   });
 
@@ -235,7 +224,7 @@ describe('LanguageSwitcher', () => {
     render(<LanguageSwitcher />);
 
     const container = screen.getByRole('button', {
-      name: /english flag en/i,
+      name: /switch to english/i,
     }).parentElement;
     expect(container).toHaveClass('flex', 'items-center', 'gap-2');
   });
@@ -244,10 +233,10 @@ describe('LanguageSwitcher', () => {
     render(<LanguageSwitcher />);
 
     const englishButton = screen.getByRole('button', {
-      name: /english flag en/i,
+      name: /switch to english/i,
     });
     const portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
 
     // Focus first button
@@ -296,7 +285,7 @@ describe('LanguageSwitcher', () => {
     // Mock hook returning undefined
     mockUseTranslation.mockReturnValue(undefined);
 
-    // Should not crash
+    // Should not crash silently — destructuring undefined throws, as expected
     expect(() => render(<LanguageSwitcher />)).toThrow();
   });
 
@@ -317,7 +306,7 @@ describe('LanguageSwitcher', () => {
     render(<LanguageSwitcher />);
 
     const portugueseButton = screen.getByRole('button', {
-      name: /brazilian flag pt/i,
+      name: /mudar para português/i,
     });
     fireEvent.click(portugueseButton);
 

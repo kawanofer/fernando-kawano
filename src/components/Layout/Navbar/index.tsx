@@ -29,7 +29,6 @@ export default function Navigation() {
   ];
 
   // Section IDs are static strings — the effect runs once on mount intentionally.
-  // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => {
     const sectionIds = menuList.map(m => m.id).filter(Boolean);
     const observers: IntersectionObserver[] = [];
@@ -48,6 +47,7 @@ export default function Navigation() {
     });
 
     return () => observers.forEach(o => o.disconnect());
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (
