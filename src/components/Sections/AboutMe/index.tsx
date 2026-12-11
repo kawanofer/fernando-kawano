@@ -53,7 +53,7 @@ export default function AboutMe() {
             alt="Fernando Kawano picture"
             width={290}
             height={290}
-            quality={100}
+            quality={80}
             sizes="(max-width: 768px) 290px, 290px"
           />
         </motion.div>

@@ -54,6 +54,10 @@ export const metadata: Metadata = {
     process.env.NEXT_PUBLIC_SITE_URL ||
       'https://fernando-kawano-ivory.vercel.app/'
   ),
+  icons: {
+    icon: '/favicon.ico',
+    apple: '/apple-touch-icon.png',
+  },
   alternates: {
     canonical: '/',
     languages: {
@@ -82,7 +86,6 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
-    nocache: true,
     googleBot: {
       index: true,
       follow: true,

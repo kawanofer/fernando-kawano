@@ -42,7 +42,7 @@ const Home = async () => {
       'https://fernando-kawano-ivory.vercel.app/',
     sameAs: [
       'https://github.com/kawanofer',
-      'https://linkedin.com/in/kawanofer',
+      'https://www.linkedin.com/in/fernandokawano/',
     ],
     address: {
       '@type': 'PostalAddress',
