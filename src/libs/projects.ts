@@ -14,7 +14,7 @@ export interface ProjectData {
   demoUrl?: string;
 }
 
-export const featuredProjectIds = ['lello', 'germini', 'art-explorer'];
+export const featuredProjectIds = ['lello', 'germini', 'fluig'];
 
 export const projectsData: ProjectData[] = [
   {
@@ -42,6 +42,7 @@ export const projectsData: ProjectData[] = [
     id: 'fluig',
     title: 'TOTVS Fluig',
     descriptionKey: 'projects.fluig.description',
+    impactKey: 'projects.fluig.impact',
     technologies: [
       'CSS3',
       'Custom Elements',

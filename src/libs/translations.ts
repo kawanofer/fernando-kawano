@@ -134,6 +134,8 @@ export const translations = {
       'Built the loyalty engine powering retention programs for agro & retail brands.',
     'projects.artExplorer.impact':
       "A full-stack discovery platform connecting users to the Met Museum's collection.",
+    'projects.fluig.impact':
+      'Shipped custom components and responsive UI for TOTVS Fluig, an enterprise platform unifying systems, people, and processes.',
 
     // Project Descriptions
     'projects.lello.description':
@@ -296,6 +298,8 @@ export const translations = {
       'Construí o motor de fidelidade que alimenta programas de retenção para marcas de agro e varejo.',
     'projects.artExplorer.impact':
       'Uma plataforma full-stack de descoberta que conecta usuários ao acervo do Met Museum.',
+    'projects.fluig.impact':
+      'Desenvolvi componentes personalizados e interfaces responsivas para o TOTVS Fluig, uma plataforma empresarial que unifica sistemas, pessoas e processos.',
 
     // Project Descriptions
     'projects.lello.description':
