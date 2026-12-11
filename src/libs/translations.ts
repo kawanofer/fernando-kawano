@@ -18,13 +18,19 @@ export const translations = {
     'hero.title': 'Senior Frontend engineer',
     'hero.location': 'Curitiba - Brazil',
     'hero.downloadCV': 'Download CV',
+    'hero.positioning':
+      'TODO (Fernando): add a one-line positioning statement, e.g. "Senior Frontend Engineer · Open to remote opportunities".',
+    'hero.cta': "Let's talk",
 
     // About Me Section
     'about.title': 'About me',
+    // TODO(fernando): any measurable outcome from this role? (e.g. performance gain %, team size, delivery time)
     'about.paragraph1':
       'As a Senior Frontend Engineer with over 10 years of experience, I specialize in engineering resilient, high-performance web applications using React, Next.js, and TypeScript.',
+    // TODO(fernando): the Kenect/Maitha mentions have no numbers (unlike Lello's "1M+ users/3,000 condos") — any metric to add for those two?
     'about.paragraph2':
       'Throughout my career—spanning US-based SaaS platforms like Kenect, high-traffic enterprise solutions for 1M+ users at Lello Condomínios, and complex financial back-office systems at Maitha—I have focused on building scalable component-based architectures, robust state management patterns, and strict web accessibility standards.',
+    // TODO(fernando): "reduces operational friction, optimizes performance" is a general claim — any concrete number backing it? (e.g. load time reduction, support tickets reduced)
     'about.paragraph3':
       'I bridge deep technical execution with product-minded thinking, ensuring that every interface we ship reduces operational friction, optimizes performance, and scales seamlessly.',
     'about.paragraph4':
@@ -66,6 +72,9 @@ export const translations = {
     'skills.category.buildToolsDevOps': 'Build Tools & DevOps',
     'skills.category.designCollaboration': 'Design & Collaboration',
     'skills.category.methodologies': 'Methodologies & Tools',
+    'skills.category.aiDrivenLogic': 'AI-Driven Logic',
+    'skills.core.title': 'Core Skills',
+    'skills.secondary.title': 'Also worked with',
 
     // Contact Section
     'contact.title': 'Contact',
@@ -138,14 +147,19 @@ export const translations = {
       'Shipped custom components and responsive UI for TOTVS Fluig, an enterprise platform unifying systems, people, and processes.',
 
     // Project Descriptions
+    // Lello already has a real metric (1M+ users / 3,000 condos) — good as a reference for the others below.
     'projects.lello.description':
       'Lello Condominium, the largest condominium management company in Brazil, with over 1 million users and 3,000 condominiums.',
+    // TODO(fernando): any usage/download numbers or performance figures for the gesture animations?
     'projects.appSwap.description':
       'A minimalist Android app for cleaning up media galleries using swipe gestures. Swipe left to permanently delete a photo or video, swipe right to keep it — no hesitation, no folders, no clutter. Features 60fps animations powered by React Native Reanimated, paginated loading for large galleries, media filtering by type, and silent deletion on Android 11+.',
+    // TODO(fernando): "contributed to developing... improving... implementing" is vague — scope/scale? (e.g. number of components, user base size)
     'projects.fluig.description':
       'Enterprise productivity & collaboration platform developed by TOTVS, unifying systems, people and processes. I contributed to developing custom components, improving user interface interactions, and implementing responsive design patterns for better user experience.',
+    // TODO(fernando): any retention/engagement numbers from the loyalty programs built on this platform?
     'projects.germini.description':
       'Customer loyalty platform helping companies build and manage retention programs. Developed with modern React patterns, Redux for state management, and Material-UI for consistent design. Features include campaign management, customer analytics, and reward tracking.',
+    // TODO(fernando): any performance numbers from the caching/queue systems (e.g. response time, throughput)?
     'projects.artExplorer.description':
       'A comprehensive web application that allows users to explore and discover artworks from the renowned Metropolitan Museum of Art in New York. Features modern UI, search functionality, favorites management, and includes both frontend and backend implementation with caching and queue systems.',
     'projects.button.visit.website': 'Visit Website',
@@ -176,6 +190,9 @@ export const translations = {
     'hero.title': 'Senior Frontend engineer',
     'hero.location': 'Curitiba - Brasil',
     'hero.downloadCV': 'Baixar CV',
+    'hero.positioning':
+      'TODO (Fernando): adicione uma frase de posicionamento, ex.: "Engenheiro Frontend Sênior · Aberto a oportunidades remotas".',
+    'hero.cta': 'Vamos conversar',
 
     // About Me Section
     'about.title': 'Sobre mim',
@@ -224,6 +241,9 @@ export const translations = {
     'skills.category.buildToolsDevOps': 'Build Tools & DevOps',
     'skills.category.designCollaboration': 'Design & Colaboração',
     'skills.category.methodologies': 'Metodologias & Ferramentas',
+    'skills.category.aiDrivenLogic': 'Lógica Orientada por IA',
+    'skills.core.title': 'Habilidades Principais',
+    'skills.secondary.title': 'Também trabalhei com',
 
     // Contact Section
     'contact.title': 'Contato',
@@ -302,6 +322,7 @@ export const translations = {
       'Desenvolvi componentes personalizados e interfaces responsivas para o TOTVS Fluig, uma plataforma empresarial que unifica sistemas, pessoas e processos.',
 
     // Project Descriptions
+    // See the TODO(fernando) metric questions on the matching EN keys above — apply the same numbers here once provided.
     'projects.lello.description':
       'Lello condominios, a maior administradora de condomínios do Brasil, com mais de 1 milhão de usuários e 3.000 condomínios.',
     'projects.appSwap.description':

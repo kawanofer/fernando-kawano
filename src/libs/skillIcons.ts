@@ -12,7 +12,10 @@ import {
 } from 'react-icons/di';
 import {
   SiBamboo,
+  SiClaude,
+  SiCursor,
   SiFigma,
+  SiGithubcopilot,
   SiJenkins,
   SiJest,
   SiJira,
@@ -63,6 +66,10 @@ export const skillIcons: Record<string, IconType> = {
   Jenkins: SiJenkins,
   Jira: SiJira,
   Bamboo: SiBamboo,
+  Cursor: SiCursor,
+  'Claude Code': SiClaude,
+  'GitHub Copilot': SiGithubcopilot,
+  // ChatGPT has no react-icons entry — falls back to dot in Pill
 };
 
 /** Brand colors for skill icons. Keys must match skillIcons keys. */
@@ -93,4 +100,7 @@ export const skillColors: Record<string, string> = {
   Jenkins: '#D24939',
   Jira: '#0052CC',
   Bamboo: '#0052CC',
+  Cursor: '#ffffff',
+  'Claude Code': '#D97757',
+  'GitHub Copilot': '#ffffff',
 };

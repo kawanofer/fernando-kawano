@@ -3,6 +3,7 @@
 import React from 'react';
 
 import Image from 'next/image';
+import Link from 'next/link';
 
 import { motion, useReducedMotion } from 'framer-motion';
 import { FaCloudDownloadAlt } from 'react-icons/fa';
@@ -78,9 +79,12 @@ export default function Hero() {
           <p className="flex justify-center pt-2 text-base font-thin text-zinc-500 sm:text-lg lg:justify-start">
             {t('hero.location')}
           </p>
+          <p className="text-tertiary flex justify-center pt-4 text-sm italic sm:text-base lg:justify-start">
+            {t('hero.positioning')}
+          </p>
         </header>
 
-        <div className="flex justify-center lg:justify-start">
+        <div className="flex flex-wrap justify-center gap-3 lg:justify-start">
           <Button
             icon={FaCloudDownloadAlt}
             onClick={handleOpenCV}
@@ -89,6 +93,12 @@ export default function Hero() {
           >
             {t('hero.downloadCV')}
           </Button>
+          <Link
+            href="/#contact"
+            className="border-tertiary text-tertiary hover:bg-tertiary focus-visible:ring-tertiary flex w-48 items-center justify-center rounded-md border px-4 py-2 transition-colors hover:text-black focus-visible:ring-2 focus-visible:outline-none"
+          >
+            {t('hero.cta')}
+          </Link>
         </div>
       </motion.div>
 
