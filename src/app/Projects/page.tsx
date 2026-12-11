@@ -45,7 +45,9 @@ export default function ProjectsPage() {
     description: t(project.descriptionKey),
   }));
 
-  const getCategoryColor = (category: (typeof projectsData)[number]['category']) => {
+  const getCategoryColor = (
+    category: (typeof projectsData)[number]['category']
+  ) => {
     switch (category) {
       case 'Front-end':
         return 'primary';
