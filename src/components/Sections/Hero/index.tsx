@@ -13,7 +13,7 @@ import { Section } from '@/components/UI/Section';
 
 import { useTranslation } from '@/libs/translations';
 
-import KawanoKanji from '/public/kawano-kanji.svg';
+import Hanko from '/public/hanko.png';
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -108,13 +108,11 @@ export default function Hero() {
       >
         <Image
           alt=""
-          className="rounded-full bg-white"
+          className="rounded-full"
           priority={true}
-          src={KawanoKanji}
-          width={400}
-          height={400}
-          sizes="(max-width: 768px) 0px, (max-width: 1024px) 300px, 400px"
-          style={{ width: '100%', height: 'auto', maxWidth: '400px' }}
+          src={Hanko}
+          width={300}
+          height={300}
           placeholder="blur"
           blurDataURL="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmOWY5ZjkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjwvc3ZnPg=="
         />
