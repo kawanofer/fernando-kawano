@@ -74,7 +74,6 @@ export const translations = {
     'skills.category.methodologies': 'Methodologies & Tools',
     'skills.category.aiDrivenLogic': 'AI-Driven Logic',
     'skills.core.title': 'Core Skills',
-    'skills.secondary.title': 'Also worked with',
 
     // Contact Section
     'contact.title': 'Contact',
@@ -243,7 +242,6 @@ export const translations = {
     'skills.category.methodologies': 'Metodologias & Ferramentas',
     'skills.category.aiDrivenLogic': 'Lógica Orientada por IA',
     'skills.core.title': 'Habilidades Principais',
-    'skills.secondary.title': 'Também trabalhei com',
 
     // Contact Section
     'contact.title': 'Contato',

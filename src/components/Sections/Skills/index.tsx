@@ -3,7 +3,6 @@
 import React from 'react';
 
 import { motion, useReducedMotion } from 'framer-motion';
-import { FaChevronDown } from 'react-icons/fa';
 
 import { Section } from '@/components/UI/Section';
 import SectionTitle from '@/components/UI/SectionTitle';
@@ -153,43 +152,33 @@ export default function Skills() {
         </div>
       </motion.div>
 
-      <details className="group container">
-        <summary className="text-secondary hover:text-text focus-visible:ring-tertiary flex w-fit cursor-pointer list-none items-center gap-2 text-xs tracking-widest uppercase focus-visible:ring-2 focus-visible:outline-none [&::-webkit-details-marker]:hidden">
-          {t('skills.secondary.title')}
-          <FaChevronDown
-            className="h-3 w-3 transition-transform duration-200 group-open:rotate-180"
-            aria-hidden="true"
-          />
-        </summary>
-
-        <motion.div
-          className="mt-6 flex flex-col gap-8"
-          variants={container}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-10%' }}
-        >
-          {secondaryCategories.map(category => (
-            <motion.div key={category.labelKey} variants={categoryVariants}>
-              <p className="text-secondary mb-3 text-xs tracking-widest uppercase">
-                {t(category.labelKey)}
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {category.skills.map(skill => (
-                  <Pill
-                    key={skill}
-                    value={skill}
-                    {...(skillIcons[skill] ? { icon: skillIcons[skill] } : {})}
-                    {...(skillColors[skill]
-                      ? { iconColor: skillColors[skill] }
-                      : {})}
-                  />
-                ))}
-              </div>
-            </motion.div>
-          ))}
-        </motion.div>
-      </details>
+      <motion.div
+        className="container flex flex-col gap-8"
+        variants={container}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, margin: '-10%' }}
+      >
+        {secondaryCategories.map(category => (
+          <motion.div key={category.labelKey} variants={categoryVariants}>
+            <p className="text-secondary mb-3 text-xs tracking-widest uppercase">
+              {t(category.labelKey)}
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {category.skills.map(skill => (
+                <Pill
+                  key={skill}
+                  value={skill}
+                  {...(skillIcons[skill] ? { icon: skillIcons[skill] } : {})}
+                  {...(skillColors[skill]
+                    ? { iconColor: skillColors[skill] }
+                    : {})}
+                />
+              ))}
+            </div>
+          </motion.div>
+        ))}
+      </motion.div>
     </Section>
   );
 }
