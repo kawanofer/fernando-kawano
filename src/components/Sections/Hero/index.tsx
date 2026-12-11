@@ -73,10 +73,10 @@ export default function Hero() {
               </span>
             </span>
           </h1>
-          <p className="pt-2 text-xl font-thin text-zinc-500 sm:text-2xl">
+          <p className="pt-2 text-xl font-thin text-zinc-400 sm:text-2xl">
             {t('hero.title')}
           </p>
-          <p className="flex justify-center pt-2 text-base font-thin text-zinc-500 sm:text-lg lg:justify-start">
+          <p className="flex justify-center pt-2 text-base font-thin text-zinc-400 sm:text-lg lg:justify-start">
             {t('hero.location')}
           </p>
         </header>
@@ -86,7 +86,7 @@ export default function Hero() {
             icon={FaCloudDownloadAlt}
             onClick={handleOpenCV}
             className="flex w-48 items-center gap-3"
-            aria-label="Download Fernando Kawano's CV (opens in new tab)"
+            aria-label={`${t('hero.downloadCV')} ${t('hero.downloadCV.ariaSuffix')}`}
           >
             {t('hero.downloadCV')}
           </Button>

@@ -55,6 +55,7 @@ export default function AboutMe() {
             height={290}
             quality={80}
             sizes="(max-width: 768px) 290px, 290px"
+            priority
           />
         </motion.div>
 

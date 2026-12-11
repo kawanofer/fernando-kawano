@@ -15,9 +15,10 @@ export const translations = {
 
     // Hero Section
     'hero.greeting': 'Hi! I am',
-    'hero.title': 'Senior Frontend engineer',
+    'hero.title': 'Senior Frontend Engineer',
     'hero.location': 'Curitiba - Brazil',
     'hero.downloadCV': 'Download CV',
+    'hero.downloadCV.ariaSuffix': "(Fernando Kawano's CV, opens in new tab)",
     'hero.cta': "Let's talk",
 
     // About Me Section
@@ -184,9 +185,10 @@ export const translations = {
 
     // Hero Section
     'hero.greeting': 'Olá! Eu sou o',
-    'hero.title': 'Senior Frontend engineer',
+    'hero.title': 'Senior Frontend Engineer',
     'hero.location': 'Curitiba - Brasil',
     'hero.downloadCV': 'Baixar CV',
+    'hero.downloadCV.ariaSuffix': '(CV de Fernando Kawano, abre em nova aba)',
     'hero.cta': 'Vamos conversar',
 
     // About Me Section
