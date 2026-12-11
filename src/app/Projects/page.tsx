@@ -21,6 +21,7 @@ import { StructuredData } from '@/components/SEO';
 import { Title } from '@/components/UI';
 import { Section } from '@/components/UI/Section';
 
+import { projectsData } from '@/libs/projects';
 import { useTranslation } from '@/libs/translations';
 
 // Dynamic import for Carousel component (heavy with image processing)
@@ -36,134 +37,15 @@ const Carousel = dynamic(() => import('@/components/Layout/Carousel'), {
   ssr: false, // Disable SSR for image carousel for better performance
 });
 
-interface ProjectProps {
-  category: 'Front-end' | 'Fullstack' | 'Mobile';
-  description: string;
-  githubProjectBackend?: string;
-  githubProjectFrontend?: string;
-  githubUrl?: string;
-  images?: string[];
-  liveUrl?: string;
-  technologies: string[];
-  title: string;
-  website?: string;
-}
-
 export default function ProjectsPage() {
   const { t } = useTranslation();
 
-  const projects: ProjectProps[] = [
-    {
-      title: 'Lello Condominios',
-      description: t('projects.lello.description'),
-      technologies: [
-        'Context API',
-        'Material-UI',
-        'React Hook Form',
-        'React',
-        'Redux',
-        'TypeScript',
-      ],
-      images: [
-        '/projects/lello1.avif',
-        '/projects/lello2.avif',
-        '/projects/lello3.avif',
-      ],
-      website: 'https://www.lellocondominios.com.br/',
-      category: 'Front-end',
-    },
-    {
-      title: 'TOTVS Fluig',
-      description: t('projects.fluig.description'),
-      technologies: [
-        'CSS3',
-        'Custom Elements',
-        'ES6+',
-        'HTML5',
-        'JavaScript',
-        'KendoUI',
-        'MustacheJs',
-        'SASS',
-      ],
-      images: [
-        '/projects/fluig1.avif',
-        '/projects/fluig2.avif',
-        '/projects/fluig3.avif',
-      ],
-      website: 'https://en.fluig.com/',
-      category: 'Front-end',
-    },
-    {
-      title: 'Germini Platform – Agro & Retail Loyalty Management',
-      description: t('projects.germini.description'),
-      technologies: [
-        'Chart.js',
-        'Context API',
-        'i18next',
-        'Material-UI',
-        'React',
-        'Redux-thunk',
-        'REST API',
-      ],
-      images: ['/projects/germini1.avif', '/projects/germini2.avif'],
-      website: 'https://germini.com.br/',
-      category: 'Front-end',
-    },
-    {
-      title: 'Art Explorer React',
-      description: t('projects.artExplorer.description'),
-      images: [
-        '/projects/met_museum1.avif',
-        '/projects/met_museum2.avif',
-        '/projects/met_museum3.avif',
-      ],
-      technologies: [
-        'Express',
-        'Jest',
-        'Material-UI',
-        'MongoDB',
-        'Next.js',
-        'Node.js',
-        'React',
-        'RTL',
-        'TypeScript',
-      ],
-      githubProjectFrontend: 'https://github.com/kawanofer/art-explorer-react',
-      githubProjectBackend: 'https://github.com/kawanofer/met-museum-backend',
-      category: 'Fullstack',
-    },
-    {
-      title: 'Personal Portfolio',
-      description: t('projects.portfolio.description'),
-      images: ['/projects/portfolio1.avif', '/projects/portfolio2.avif'],
-      technologies: [
-        'i18next',
-        'Material-UI',
-        'Next.js',
-        'React',
-        'Tailwind CSS',
-        'TypeScript',
-      ],
-      githubProjectFrontend: 'https://github.com/kawanofer/fernando-kawano',
-      category: 'Front-end',
-    },
-    {
-      title: 'App Swap to Delete',
-      description: t('projects.appSwap.description'),
-      technologies: [
-        'Expo Router',
-        'Expo',
-        'React Native Gesture Handler',
-        'React Native Reanimated',
-        'React Native',
-        'TypeScript',
-      ],
-      images: ['/projects/swap_to_delete.avif'],
-      category: 'Mobile',
-    },
-  ];
+  const projects = projectsData.map(project => ({
+    ...project,
+    description: t(project.descriptionKey),
+  }));
 
-  const getCategoryColor = (category: ProjectProps['category']) => {
+  const getCategoryColor = (category: (typeof projectsData)[number]['category']) => {
     switch (category) {
       case 'Front-end':
         return 'primary';
@@ -216,7 +98,7 @@ export default function ProjectsPage() {
             <div className="flex flex-col gap-12">
               {projects.map(project => (
                 <motion.div
-                  key={project.title}
+                  key={project.id}
                   className="transition-shadow duration-200 hover:shadow-[0_8px_24px_rgba(67,85,133,0.25)]"
                   whileHover={{ y: -4 }}
                   transition={{ duration: 0.2 }}

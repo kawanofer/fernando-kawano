@@ -17,6 +17,15 @@ const Education = dynamic(() => import('@/components/Sections/Education'), {
   ),
 });
 
+const FeaturedProjects = dynamic(
+  () => import('@/components/Sections/FeaturedProjects'),
+  {
+    loading: () => (
+      <div className="flex h-96 items-center justify-center">Loading…</div>
+    ),
+  }
+);
+
 const Skills = dynamic(() => import('@/components/Sections/Skills'), {
   loading: () => (
     <div className="flex h-96 items-center justify-center">Loading…</div>
@@ -90,6 +99,7 @@ const Home = async () => {
         <Hero />
         <AboutMe />
         <Education />
+        <FeaturedProjects />
         <Skills />
         <Contact />
       </Layout>

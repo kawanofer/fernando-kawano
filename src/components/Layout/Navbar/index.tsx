@@ -23,7 +23,7 @@ export default function Navigation() {
   const menuList = [
     { label: t('nav.about'), href: '/#aboutme', id: 'aboutme' },
     { label: t('nav.education'), href: '/#education', id: 'education' },
-    { label: t('nav.projects'), href: '/Projects', id: '' },
+    { label: t('nav.projects'), href: '/#projects', id: 'projects' },
     { label: t('nav.skills'), href: '/#skills', id: 'skills' },
     { label: t('nav.contact'), href: '/#contact', id: 'contact' },
   ];

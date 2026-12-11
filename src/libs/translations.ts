@@ -123,6 +123,18 @@ export const translations = {
     'projects.visitGithub': 'Visit GitHub',
     'projects.loading.images': 'Loading images...',
 
+    // Featured Projects (Home)
+    'projects.featured.title': 'Featured Projects',
+    'projects.featured.subtitle':
+      'A closer look at a few projects that shaped my recent work.',
+    'projects.featured.seeAll': 'See all projects',
+    'projects.lello.impact':
+      'Scaled a management platform serving 1M+ residents across 3,000+ condominiums.',
+    'projects.germini.impact':
+      'Built the loyalty engine powering retention programs for agro & retail brands.',
+    'projects.artExplorer.impact':
+      "A full-stack discovery platform connecting users to the Met Museum's collection.",
+
     // Project Descriptions
     'projects.lello.description':
       'Lello Condominium, the largest condominium management company in Brazil, with over 1 million users and 3,000 condominiums.',
@@ -272,6 +284,18 @@ export const translations = {
     'projects.button.frontend.code': 'Código Frontend',
     'projects.button.backend.code': 'Código Backend',
     'projects.loading.images': 'Carregando imagens...',
+
+    // Featured Projects (Home)
+    'projects.featured.title': 'Projetos em Destaque',
+    'projects.featured.subtitle':
+      'Um olhar mais de perto sobre alguns projetos que marcaram meu trabalho recente.',
+    'projects.featured.seeAll': 'Ver todos os projetos',
+    'projects.lello.impact':
+      'Escalei uma plataforma de gestão com mais de 1 milhão de moradores em 3.000+ condomínios.',
+    'projects.germini.impact':
+      'Construí o motor de fidelidade que alimenta programas de retenção para marcas de agro e varejo.',
+    'projects.artExplorer.impact':
+      'Uma plataforma full-stack de descoberta que conecta usuários ao acervo do Met Museum.',
 
     // Project Descriptions
     'projects.lello.description':

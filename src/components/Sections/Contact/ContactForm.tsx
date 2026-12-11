@@ -403,7 +403,7 @@ export default function ContactForm() {
                 onBlur={handleFieldBlur}
               />
               <div id="message-help" className="sr-only">
-                {t('contact.form.message.help')}.
+                {t('contact.form.message.help')}
               </div>
               {errors.message && (
                 <p
