@@ -10,6 +10,7 @@
   --color-text: #F7F7F7;
   --color-card: #3a4750;
   --color-border: #4a5865;
+  --color-cta: #b12726;
 }
 
 @layer base {

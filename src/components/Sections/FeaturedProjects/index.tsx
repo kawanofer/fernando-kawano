@@ -153,7 +153,7 @@ export default function FeaturedProjects() {
       <div className="mt-10 flex justify-center">
         <Link
           href="/Projects"
-          className="bg-primary hover:bg-secondary focus-visible:ring-tertiary rounded-md px-5 py-2.5 text-white transition-colors focus-visible:ring-2 focus-visible:outline-none"
+          className="bg-cta hover:bg-cta/90 focus-visible:ring-cta rounded-md px-5 py-2.5 text-white transition-colors focus-visible:ring-2 focus-visible:outline-none"
         >
           {t('projects.featured.seeAll')}
         </Link>

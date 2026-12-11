@@ -85,14 +85,14 @@ export default function Hero() {
           <Button
             icon={FaCloudDownloadAlt}
             onClick={handleOpenCV}
-            className="flex w-48 items-center gap-3"
+            className="!bg-cta hover:!bg-cta/90 focus-visible:!ring-cta flex w-48 items-center gap-3"
             aria-label={`${t('hero.downloadCV')} ${t('hero.downloadCV.ariaSuffix')}`}
           >
             {t('hero.downloadCV')}
           </Button>
           <Link
             href="/#contact"
-            className="border-tertiary text-tertiary hover:bg-tertiary focus-visible:ring-tertiary flex w-48 items-center justify-center rounded-md border px-4 py-2 transition-colors hover:text-black focus-visible:ring-2 focus-visible:outline-none"
+            className="border-cta hover:bg-cta focus-visible:ring-cta flex w-48 items-center justify-center rounded-md border px-4 py-2 text-white transition-colors focus-visible:ring-2 focus-visible:outline-none"
           >
             {t('hero.cta')}
           </Link>

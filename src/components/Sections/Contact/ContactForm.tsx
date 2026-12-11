@@ -421,7 +421,7 @@ export default function ContactForm() {
           <button
             type="submit"
             disabled={isSubmitting || submitStatus === 'submitting'}
-            className="bg-secondary hover:bg-secondary/90 disabled:bg-secondary/50 focus:ring-secondary focus:ring-offset-background-2 flex w-full items-center justify-center gap-2 rounded-lg px-6 py-3 font-semibold text-white transition-all duration-200 focus:ring-2 focus:ring-offset-2 focus:outline-none disabled:cursor-not-allowed"
+            className="bg-cta hover:bg-cta/90 disabled:bg-cta/50 focus:ring-cta focus:ring-offset-background-2 flex w-full items-center justify-center gap-2 rounded-lg px-6 py-3 font-semibold text-white transition-all duration-200 focus:ring-2 focus:ring-offset-2 focus:outline-none disabled:cursor-not-allowed"
             aria-describedby="submit-help"
           >
             {isSubmitting || submitStatus === 'submitting' ? (
