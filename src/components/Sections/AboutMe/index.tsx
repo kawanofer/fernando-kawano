@@ -26,15 +26,6 @@ export default function AboutMe() {
     },
   };
 
-  const textVariants = {
-    hidden: prefersReducedMotion ? {} : { x: 48, opacity: 0 },
-    visible: {
-      x: 0,
-      opacity: 1,
-      transition: { duration: 0.7, ease: 'easeOut' as const, delay: 0.15 },
-    },
-  };
-
   return (
     <Section id="aboutme" className="bg-background-2">
       <SectionTitle title={t('about.title')} />
@@ -59,13 +50,7 @@ export default function AboutMe() {
           />
         </motion.div>
 
-        <motion.div
-          className="bg-background p-4 text-white md:w-4/5"
-          variants={textVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-15%' }}
-        >
+        <div className="bg-background p-4 text-white md:w-4/5">
           <p className="text-lg leading-relaxed">
             {t('about.paragraph1')}
             <br />
@@ -106,7 +91,7 @@ export default function AboutMe() {
               <p>{t('about.languages.level.advanced')}</p>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
     </Section>
   );
