@@ -140,10 +140,8 @@ export default function ContactForm() {
         {/* Form instructions for screen readers */}
         <div className="sr-only" aria-live="polite">
           <p>
-            {t('contact.form.has')}{' '}
-            {Object.keys(errors).length > 0
-              ? `${Object.keys(errors).length} ${t('contact.form.validation.errors')}. `
-              : ''}
+            {Object.keys(errors).length > 0 &&
+              `${t('contact.form.has')} ${Object.keys(errors).length} ${t('contact.form.validation.errors')} `}
             {t('contact.form.instructions')}
           </p>
         </div>

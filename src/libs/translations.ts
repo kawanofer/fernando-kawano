@@ -15,7 +15,7 @@ export const translations = {
 
     // Hero Section
     'hero.greeting': 'Hi! I am',
-    'hero.title': 'Frontend engineer',
+    'hero.title': 'Senior Frontend engineer',
     'hero.location': 'Curitiba - Brazil',
     'hero.downloadCV': 'Download CV',
 
@@ -24,7 +24,7 @@ export const translations = {
     'about.paragraph1':
       'As a Senior Frontend Engineer with over 10 years of experience, I specialize in engineering resilient, high-performance web applications using React, Next.js, and TypeScript.',
     'about.paragraph2':
-      'Throughout my career—spanning US-based SaaS platforms like Kenect, high-traffic enterprise solutions for 1M+ users at Lello Condomínios, and complex financial back-office systems at Maitha- I have focused on building scalable component-based architectures, robust state management patterns, and strict web accessibility standards.',
+      'Throughout my career—spanning US-based SaaS platforms like Kenect, high-traffic enterprise solutions for 1M+ users at Lello Condomínios, and complex financial back-office systems at Maitha—I have focused on building scalable component-based architectures, robust state management patterns, and strict web accessibility standards.',
     'about.paragraph3':
       'I bridge deep technical execution with product-minded thinking, ensuring that every interface we ship reduces operational friction, optimizes performance, and scales seamlessly.',
     'about.paragraph4':
@@ -102,10 +102,12 @@ export const translations = {
     'contact.form.message.help':
       'Press Enter or Space to submit the contact form after filling in all required fields.',
 
-    'contact.form.has': 'This form has ',
-    'contact.form.validation.errors': 'validation errors',
+    'contact.form.has': 'This form has',
+    'contact.form.validation.errors': 'validation errors.',
     'contact.form.instructions':
       'Fields marked with an asterisk (*) are required. Use Tab to navigate between fields and Enter to submit.',
+    'contact.form.help':
+      'Review all fields before submitting. The send button activates once the required fields are filled in correctly.',
 
     // Projects Section
     'projects.title': 'Projects',
@@ -157,16 +159,16 @@ export const translations = {
 
     // Hero Section
     'hero.greeting': 'Olá! Eu sou o',
-    'hero.title': 'Frontend engineer',
+    'hero.title': 'Senior Frontend engineer',
     'hero.location': 'Curitiba - Brasil',
     'hero.downloadCV': 'Baixar CV',
 
     // About Me Section
     'about.title': 'Sobre mim',
     'about.paragraph1':
-      'Como Engenheiro Front-End Sênior com mais de 10 anos de experiência, sou especializado em desenvolver aplicações web resilientes e de alta performance usando React, Next.js e TypeScript.',
+      'Como Engenheiro Frontend Sênior com mais de 10 anos de experiência, sou especializado em desenvolver aplicações web resilientes e de alta performance usando React, Next.js e TypeScript.',
     'about.paragraph2':
-      'Ao longo da minha carreira—passando por plataformas SaaS americanas como a Kenect, soluções corporativas de alto tráfego para mais de 1 milhão de usuários na Lello Condomínios, e sistemas financeiros complexos de back-office na Maitha- tenho focado em construir arquiteturas escaláveis baseadas em componentes, padrões robustos de gerenciamento de estado e rigorosos padrões de acessibilidade web.',
+      'Ao longo da minha carreira—passando por plataformas SaaS americanas como a Kenect, soluções corporativas de alto tráfego para mais de 1 milhão de usuários na Lello Condomínios, e sistemas financeiros complexos de back-office na Maitha—tenho focado em construir arquiteturas escaláveis baseadas em componentes, padrões robustos de gerenciamento de estado e rigorosos padrões de acessibilidade web.',
     'about.paragraph3':
       'Conecto a execução técnica profunda com uma mentalidade orientada a produto, garantindo que cada interface entregue reduza atrito operacional, otimize performance e escale sem problemas.',
     'about.paragraph4':
@@ -200,7 +202,7 @@ export const translations = {
     // Skills Section
     'skills.title': 'Habilidades',
     'skills.category.coreLanguages': 'Linguagens Principais',
-    'skills.category.frontEndFrameworks': 'Frameworks Front-End',
+    'skills.category.frontEndFrameworks': 'Frameworks Frontend',
     'skills.category.stateManagement': 'Gerenciamento de Estado',
     'skills.category.stylingUiUx': 'Estilização & UI/UX',
     'skills.category.backEndDatabase': 'Back-End & Banco de Dados',
@@ -247,10 +249,12 @@ export const translations = {
     'contact.form.message.help':
       'Pressione Enter ou Espaço para enviar o formulário de contato após preencher todos os campos obrigatórios.',
 
-    'contact.form.has': 'Este formulário tem ',
-    'contact.form.validation.errors': 'erros de validação',
+    'contact.form.has': 'Este formulário tem',
+    'contact.form.validation.errors': 'erros de validação.',
     'contact.form.instructions':
       'Os campos marcados com um asterisco (*) são obrigatórios. Use Tab para navegar entre os campos e Enter para enviar.',
+    'contact.form.help':
+      'Revise todos os campos antes de enviar. O botão de envio é ativado quando os campos obrigatórios estão preenchidos corretamente.',
 
     // Projects Section
     'projects.title': 'Projetos',

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: '%s | Fernando Kawano',
   },
   description:
-    'Senior Front-End Engineer with 10+ years delivering scalable, user-focused digital products. Deep expertise in React, TypeScript, Next.js, Redux, Node.js, and NestJS. Based in Curitiba, Brazil.',
+    'Senior Frontend Engineer with 10+ years delivering scalable, user-focused digital products. Deep expertise in React, TypeScript, Next.js, Redux, Node.js, and NestJS. Based in Curitiba, Brazil.',
   keywords: [
     'Fernando Kawano',
     'Frontend Engineer',
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     url: '/',
     title: 'Fernando Kawano - Frontend Engineer Portfolio',
     description:
-      'Senior Front-End Engineer with 10+ years delivering scalable, user-focused digital products. Deep expertise in React, TypeScript, Next.js, Redux, Node.js, and NestJS. Based in Curitiba, Brazil.',
+      'Senior Frontend Engineer with 10+ years delivering scalable, user-focused digital products. Deep expertise in React, TypeScript, Next.js, Redux, Node.js, and NestJS. Based in Curitiba, Brazil.',
     siteName: 'Fernando Kawano Portfolio',
     images: [
       {
