@@ -109,7 +109,6 @@ export default function Hero() {
         <Image
           alt=""
           className="rounded-full"
-          priority={true}
           src={Hanko}
           width={300}
           height={300}
