@@ -79,9 +79,6 @@ export default function Hero() {
           <p className="flex justify-center pt-2 text-base font-thin text-zinc-500 sm:text-lg lg:justify-start">
             {t('hero.location')}
           </p>
-          <p className="text-tertiary flex justify-center pt-4 text-sm italic sm:text-base lg:justify-start">
-            {t('hero.positioning')}
-          </p>
         </header>
 
         <div className="flex flex-wrap justify-center gap-3 lg:justify-start">

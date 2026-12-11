@@ -18,8 +18,6 @@ export const translations = {
     'hero.title': 'Senior Frontend engineer',
     'hero.location': 'Curitiba - Brazil',
     'hero.downloadCV': 'Download CV',
-    'hero.positioning':
-      'TODO (Fernando): add a one-line positioning statement, e.g. "Senior Frontend Engineer · Open to remote opportunities".',
     'hero.cta': "Let's talk",
 
     // About Me Section
@@ -189,8 +187,6 @@ export const translations = {
     'hero.title': 'Senior Frontend engineer',
     'hero.location': 'Curitiba - Brasil',
     'hero.downloadCV': 'Baixar CV',
-    'hero.positioning':
-      'TODO (Fernando): adicione uma frase de posicionamento, ex.: "Engenheiro Frontend Sênior · Aberto a oportunidades remotas".',
     'hero.cta': 'Vamos conversar',
 
     // About Me Section
