@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Fernando Kawano — Portfolio
+
+My personal portfolio site, built with Next.js. It showcases my projects, skills, and background, and includes a contact form for reaching out directly.
+
+**Live site:** [www.fernando-kawano-ivory.vercel.app/](https://fernando-kawano-ivory.vercel.app/)
+
+![Architecture diagram](public/diagram.png)
+
+## Features
+
+- **Hero, About, Skills, Featured Projects, and Contact sections** on a single-page layout
+- **Dedicated Projects page** with a full project list
+- **Internationalization** — English and Portuguese, with a language switcher
+- **Contact form** powered by [Resend](https://resend.com) for email delivery
+- **Smooth animations** with Framer Motion
+- **Light/dark theming** via MUI and Emotion
+- PWA support (manifest, icons, service worker)
+
+## Tech Stack
+
+- [Next.js 15](https://nextjs.org/) (App Router) + React 19
+- TypeScript
+- [MUI](https://mui.com/) + Emotion for components and styling
+- Tailwind CSS
+- Framer Motion for animations
+- React Hook Form + Yup for form validation
+- Resend for transactional email
+- Jest + React Testing Library for tests
 
 ## Getting Started
 
-First, run the development server:
+Requires Node.js 22+.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build for production |
+| `npm run start` | Start the production server |
+| `npm run lint` / `npm run lint:fix` | Lint the codebase |
+| `npm run format` / `npm run format:check` | Format with Prettier |
+| `npm test` / `npm run test:watch` / `npm run test:coverage` | Run the test suite |
+| `npm run analyze` | Analyze the production bundle |
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/            # Next.js App Router pages (Home, Projects)
+├── components/
+│   ├── Layout/     # Navbar and shared layout pieces
+│   ├── Sections/   # Hero, AboutMe, Skills, FeaturedProjects, Contact
+│   └── UI/         # Reusable UI components (e.g. LanguageSwitcher)
+└── libs/           # Translations, project data, skill icons, etc.
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Deployed on [Vercel](https://vercel.com). Pushes to `main` trigger a production deployment.
