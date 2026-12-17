@@ -9,6 +9,7 @@ export const translations = {
     // Navigation
     'nav.about': 'About me',
     'nav.education': 'Education',
+    'nav.testimonials': 'Testimonials',
     'nav.projects': 'Projects',
     'nav.skills': 'Skills',
     'nav.contact': 'Contact',
@@ -37,7 +38,7 @@ export const translations = {
     'about.languages.english': 'English',
     'about.languages.portuguese': 'Portuguese (Brazil)',
     'about.languages.level.native': 'Native',
-    'about.languages.level.advanced': 'B2/C1',
+    'about.languages.level.advanced': 'C1/C2',
 
     // Education Section
     'education.title': 'Education',
@@ -130,6 +131,24 @@ export const translations = {
     'projects.visitGithub': 'Visit GitHub',
     'projects.loading.images': 'Loading images...',
 
+    // Testimonials (Home)
+    'testimonials.title': 'Testimonials',
+    'testimonials.subtitle':
+      'What colleagues and managers say about working with me.',
+    'testimonials.previous': 'Previous testimonial',
+    'testimonials.next': 'Next testimonial',
+    'testimonials.goto': 'Go to testimonial',
+    'testimonials.gabriel-paiva.quote':
+      "I've had the pleasure of working with Fernando for several years at a US-based company, where we collaborated on the same project. During that time, he led all Front-end development efforts, taking ownership of the entire process — from requirements refinement and technical implementation to deployment. Fernando is an extremely detail-oriented professional who consistently delivers high-quality work. He combines strong technical skills with a great sense of ownership and commitment, ensuring that every detail is carefully considered throughout the development process. Beyond his technical expertise, one of the things I particularly appreciate about Fernando is his curiosity and continuous drive to learn. He is always exploring new concepts and staying up to date with the latest developments in Front-end technologies and AI Engineering. I truly enjoyed working with him and would highly recommend Fernando to any team looking for a talented, proactive, and quality-driven engineer.",
+    'testimonials.manollo-guedes.quote':
+      'I had the opportunity to work with Fernando Kawano for about two years at Kenect, including one year as his manager on the Integrations team. During that time, Kawano was the sole Front End Engineer on the team during a key phase, taking on primary responsibility for our entire front-end. He contributed to the early development of a platform designed to enable low-code integrations with partner systems, playing an important role in building the initial foundation of the solution and maintaining it in its early stages. Fernando is a committed and collaborative professional who adapted to a challenging environment and supported the team in delivering important outcomes.',
+    'testimonials.julio-cesar-woos.quote':
+      'We worked together at a US-based company for about two years. During the project we were working on, he was solely responsible for the entire user interface we used, allowing the team to be more productive during deliveries. Fernando is an excellent front-end engineer, committed to his work and to generating value for the company. Always respectful, he is a great coworker!',
+    'testimonials.pamela-goncalves.quote':
+      'I had the opportunity to work with Fernando in a context of solutions focused on Agribusiness. He is a highly technically qualified professional, committed to the quality of deliveries. Fernando has a strong ability to structure front-end solutions with scalability, performance, and user experience in mind, which made a real difference in highly complex scenarios while staying mindful of deadlines. He is a reliable professional with a strong sense of responsibility who contributes directly to the evolution of the product and the team.',
+    'testimonials.danilo-mesquita.quote':
+      'Fernando is an extremely focused and committed professional. A high-performance developer!',
+
     // Featured Projects (Home)
     'projects.featured.title': 'Featured Projects',
     'projects.featured.subtitle':
@@ -179,6 +198,7 @@ export const translations = {
     'nav.about': 'Sobre mim',
     'nav.education': 'Educação',
     'nav.experiences': 'Experiências',
+    'nav.testimonials': 'Depoimentos',
     'nav.projects': 'Projetos',
     'nav.skills': 'Habilidades',
     'nav.contact': 'Contato',
@@ -204,7 +224,7 @@ export const translations = {
     'about.languages.english': 'Inglês',
     'about.languages.portuguese': 'Português (Brasil)',
     'about.languages.level.native': 'Nativo',
-    'about.languages.level.advanced': 'B2/C1',
+    'about.languages.level.advanced': 'C1/C2',
 
     // Education Section
     'education.title': 'Educação',
@@ -302,6 +322,24 @@ export const translations = {
     'projects.button.frontend.code': 'Código Frontend',
     'projects.button.backend.code': 'Código Backend',
     'projects.loading.images': 'Carregando imagens...',
+
+    // Testimonials (Home)
+    'testimonials.title': 'Depoimentos',
+    'testimonials.subtitle':
+      'O que colegas e gestores dizem sobre trabalhar comigo.',
+    'testimonials.previous': 'Depoimento anterior',
+    'testimonials.next': 'Próximo depoimento',
+    'testimonials.goto': 'Ir para o depoimento',
+    'testimonials.gabriel-paiva.quote':
+      'Tive o prazer de trabalhar com o Fernando por vários anos em uma empresa norte-americana, onde colaboramos no mesmo projeto. Durante esse período, ele liderou todos os esforços de desenvolvimento Front-end, assumindo a responsabilidade por todo o processo — desde o refinamento de requisitos e a implementação técnica até o deploy. Fernando é um profissional extremamente detalhista que entrega consistentemente um trabalho de alta qualidade. Ele combina fortes habilidades técnicas com um grande senso de propriedade e comprometimento, garantindo que cada detalhe seja cuidadosamente considerado ao longo do processo de desenvolvimento. Além da sua expertise técnica, uma das coisas que mais aprecio no Fernando é sua curiosidade e vontade contínua de aprender. Ele está sempre explorando novos conceitos e se atualizando com os últimos desenvolvimentos em tecnologias Front-end e Engenharia de IA. Realmente gostei de trabalhar com ele e recomendo fortemente o Fernando para qualquer equipe em busca de um engenheiro talentoso, proativo e focado em qualidade.',
+    'testimonials.manollo-guedes.quote':
+      'Tive a oportunidade de trabalhar com o Fernando Kawano por cerca de dois anos na Kenect, incluindo um ano como seu gestor no time de Integrações. Durante esse período, Kawano foi o único Engenheiro Front End do time em uma fase-chave, assumindo a responsabilidade principal por todo o nosso front-end. Ele contribuiu para o desenvolvimento inicial de uma plataforma criada para viabilizar integrações low-code com sistemas de parceiros, desempenhando um papel importante na construção da base inicial da solução e na sua manutenção nos estágios iniciais. Fernando é um profissional comprometido e colaborativo, que se adaptou a um ambiente desafiador e apoiou o time na entrega de resultados importantes.',
+    'testimonials.julio-cesar-woos.quote':
+      'Trabalhamos juntos em uma empresa norte-americana por cerca de dois anos. Durante o projeto em que atuávamos, ele foi o único responsável por toda a interface de usuário que utilizávamos, permitindo que o time fosse mais produtivo nas entregas. Fernando é um excelente engenheiro front-end, comprometido com seu trabalho e com a geração de valor para a empresa. Sempre respeitoso, é um ótimo colega de equipe!',
+    'testimonials.pamela-goncalves.quote':
+      'Tive a oportunidade de trabalhar com o Fernando em um contexto de soluções voltadas para o Agronegócio. É um profissional muito qualificado tecnicamente e comprometido com a qualidade das entregas. O Fernando tem uma capacidade muito boa de estruturar soluções de front-end pensando em escalabilidade, performance e experiência do usuário, o que fez bastante diferença em cenários de alta complexidade e com o cuidado com os prazos. É um profissional confiável, com senso de responsabilidade e que contribui diretamente para a evolução do produto e do time.',
+    'testimonials.danilo-mesquita.quote':
+      'O Fernando é um profissional extremamente focado e comprometido. Um desenvolvedor de alto desempenho!',
 
     // Featured Projects (Home)
     'projects.featured.title': 'Projetos em Destaque',

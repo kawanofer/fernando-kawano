@@ -46,7 +46,7 @@ export default function FeaturedProjects() {
   };
 
   return (
-    <Section id="projects" className="bg-background-2">
+    <Section id="projects">
       <SectionTitle title={t('projects.featured.title')} />
       <p className="text-secondary -mt-6 mb-10 max-w-2xl text-lg">
         {t('projects.featured.subtitle')}
