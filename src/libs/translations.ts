@@ -168,7 +168,7 @@ export const translations = {
     'projects.lello.description':
       'Lello Condominium, the largest condominium management company in Brazil, with over 1 million users and 3,000 condominiums.',
     // TODO(fernando): any usage/download numbers or performance figures for the gesture animations?
-    'projects.appSwap.description':
+    'projects.swipeToDelete.description':
       'A minimalist Android app for cleaning up media galleries using swipe gestures. Swipe left to permanently delete a photo or video, swipe right to keep it — no hesitation, no folders, no clutter. Features 60fps animations powered by React Native Reanimated, paginated loading for large galleries, media filtering by type, and silent deletion on Android 11+.',
     // TODO(fernando): "contributed to developing... improving... implementing" is vague — scope/scale? (e.g. number of components, user base size)
     'projects.fluig.description':
@@ -359,7 +359,7 @@ export const translations = {
     // See the TODO(fernando) metric questions on the matching EN keys above — apply the same numbers here once provided.
     'projects.lello.description':
       'Lello condominios, a maior administradora de condomínios do Brasil, com mais de 1 milhão de usuários e 3.000 condomínios.',
-    'projects.appSwap.description':
+    'projects.swipeToDelete.description':
       'Um aplicativo Android minimalista para organizar galerias de mídia usando gestos de deslize. Deslize para a esquerda para excluir permanentemente uma foto ou vídeo, deslize para a direita para mantê-la — sem hesitação, sem pastas, sem bagunça. Possui animações a 60fps com React Native Reanimated, carregamento paginado para galerias grandes, filtragem de mídia por tipo e exclusão silenciosa no Android 11+.',
     'projects.fluig.description':
       'Plataforma de produtividade e colaboração empresarial desenvolvida pela TOTVS, unificando sistemas, pessoas e processos. Contribuí para o desenvolvimento de componentes personalizados, aprimorando as interações da interface do usuário e implementando padrões de design responsivo para uma melhor experiência do usuário.',

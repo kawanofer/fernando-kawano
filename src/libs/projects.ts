@@ -125,9 +125,9 @@ export const projectsData: ProjectData[] = [
     category: 'Front-end',
   },
   {
-    id: 'app-swap-to-delete',
-    title: 'App Swap to Delete',
-    descriptionKey: 'projects.appSwap.description',
+    id: 'swipe-to-delete',
+    title: 'Swipe to Delete',
+    descriptionKey: 'projects.swipeToDelete.description',
     technologies: [
       'Expo Router',
       'Expo',
@@ -137,8 +137,9 @@ export const projectsData: ProjectData[] = [
       'TypeScript',
     ],
     images: ['/projects/swap_to_delete.avif'],
+    githubUrl: 'https://github.com/kawanofer/swipe-to-delete',
     category: 'Mobile',
-    // TODO(fernando): add the repository URL (githubUrl) and a demo video/store link (demoUrl) once available.
+    // TODO(fernando): add a demo video/store link (demoUrl) once available.
   },
 ];
 
