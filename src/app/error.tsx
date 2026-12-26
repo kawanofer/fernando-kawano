@@ -91,7 +91,7 @@ export default function Error({ error, reset }: ErrorProps) {
         </h1>
 
         {/* Error Description */}
-        <p className="mb-6 text-zinc-400">{getErrorDescription()}</p>
+        <p className="text-secondary mb-6">{getErrorDescription()}</p>
 
         {/* Error Details (Development Only) */}
         {process.env.NODE_ENV === 'development' && (
@@ -129,7 +129,7 @@ export default function Error({ error, reset }: ErrorProps) {
                 ? handleRefresh
                 : reset || handleRefresh
             }
-            className="bg-primary hover:bg-primary-dark focus-visible:ring-primary focus-visible:ring-offset-background flex items-center gap-2 rounded-lg px-6 py-3 text-white transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
+            className="bg-cta hover:bg-cta/90 focus-visible:ring-cta focus-visible:ring-offset-background flex items-center gap-2 rounded-lg px-6 py-3 text-white transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
             aria-label={getActionText()}
           >
             <FaRedo aria-hidden="true" />
@@ -138,7 +138,7 @@ export default function Error({ error, reset }: ErrorProps) {
 
           <Button
             onClick={handleGoHome}
-            className="bg-secondary hover:bg-secondary-dark focus-visible:ring-secondary focus-visible:ring-offset-background flex items-center gap-2 rounded-lg px-6 py-3 text-white transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
+            className="bg-secondary hover:bg-secondary/90 focus-visible:ring-secondary focus-visible:ring-offset-background flex items-center gap-2 rounded-lg px-6 py-3 text-white transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
             aria-label="Go to homepage"
           >
             <FaHome aria-hidden="true" />
@@ -147,7 +147,7 @@ export default function Error({ error, reset }: ErrorProps) {
         </div>
 
         {/* Additional Help */}
-        <div className="mt-8 text-sm text-zinc-500">
+        <div className="text-secondary mt-8 text-sm">
           <p>
             If this problem persists, try{' '}
             <button
@@ -156,7 +156,7 @@ export default function Error({ error, reset }: ErrorProps) {
                 sessionStorage.clear();
                 window.location.reload();
               }}
-              className="text-primary hover:text-primary-dark focus-visible:ring-primary focus-visible:ring-offset-background underline focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
+              className="text-tertiary hover:text-tertiary/80 focus-visible:ring-tertiary focus-visible:ring-offset-background underline focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
               aria-label="Clear browser data and refresh"
             >
               clearing your browser data

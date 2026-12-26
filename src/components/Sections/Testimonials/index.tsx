@@ -102,7 +102,7 @@ export default function Testimonials() {
         </div>
 
         <button
-          className="hover:bg-tertiary absolute top-1/2 -left-3 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-gray-200 bg-white/80 text-gray-600 shadow-md hover:text-gray-800 disabled:cursor-not-allowed disabled:opacity-50 md:-left-4"
+          className="border-border bg-card/80 text-secondary hover:bg-tertiary hover:text-background absolute top-1/2 -left-3 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border shadow-md disabled:cursor-not-allowed disabled:opacity-50 md:-left-4"
           disabled={!canScrollPrev}
           onClick={scrollPrev}
           type="button"
@@ -113,7 +113,7 @@ export default function Testimonials() {
         </button>
 
         <button
-          className="hover:bg-tertiary absolute top-1/2 -right-3 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border border-gray-200 bg-white/80 text-gray-600 shadow-md hover:text-gray-800 disabled:cursor-not-allowed disabled:opacity-50 md:-right-4"
+          className="border-border bg-card/80 text-secondary hover:bg-tertiary hover:text-background absolute top-1/2 -right-3 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full border shadow-md disabled:cursor-not-allowed disabled:opacity-50 md:-right-4"
           disabled={!canScrollNext}
           onClick={scrollNext}
           type="button"
@@ -129,10 +129,10 @@ export default function Testimonials() {
           <button
             key={testimonial.id}
             style={{ width: 16, height: 16, minWidth: 16, minHeight: 16 }}
-            className={`rounded-full transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:outline-none ${
+            className={`focus-visible:ring-tertiary rounded-full transition-colors duration-200 focus-visible:ring-2 focus-visible:outline-none ${
               index === selectedIndex
-                ? 'scale-110 bg-blue-500'
-                : 'bg-gray-300 hover:bg-gray-400'
+                ? 'bg-cta scale-110'
+                : 'bg-border hover:bg-secondary'
             }`}
             onClick={() => emblaApi?.scrollTo(index)}
             type="button"

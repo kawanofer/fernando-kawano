@@ -135,7 +135,7 @@ export default function Education() {
           className="absolute top-0 left-4 h-full w-px"
           style={{
             background:
-              'linear-gradient(to bottom, #435585, #F5E8C6, #435585, #818FB4)',
+              'linear-gradient(to bottom, var(--color-primary), var(--color-tertiary), var(--color-primary), var(--color-secondary))',
           }}
           aria-hidden="true"
         />
