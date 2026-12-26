@@ -71,9 +71,9 @@ export const metadata: Metadata = {
     siteName: 'Fernando Kawano Portfolio',
     images: [
       {
-        url: '/og-image.png',
-        width: 1200,
-        height: 630,
+        url: '/linkedin_final.png',
+        width: 1254,
+        height: 1254,
         alt: 'Fernando Kawano - Frontend Engineer Portfolio',
         type: 'image/png',
       },

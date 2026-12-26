@@ -25,9 +25,9 @@ export const metadata: Metadata = {
     url: '/Projects',
     images: [
       {
-        url: '/projects-og-image.png',
-        width: 1200,
-        height: 630,
+        url: '/linkedin_final.png',
+        width: 1254,
+        height: 1254,
         alt: 'Fernando Kawano Projects Portfolio',
       },
     ],
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     title: 'Projects - Fernando Kawano Portfolio',
     description:
       'Explore my portfolio of frontend development projects including React applications and modern web solutions.',
-    images: ['/projects-twitter-image.png'],
+    images: ['/linkedin_final.png'],
   },
 };
 
