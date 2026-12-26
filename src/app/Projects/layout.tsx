@@ -15,6 +15,9 @@ export const metadata: Metadata = {
     'Art Explorer',
     'Next.js Projects',
   ],
+  alternates: {
+    canonical: '/Projects',
+  },
   openGraph: {
     title: 'Projects - Fernando Kawano Portfolio',
     description:

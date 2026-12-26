@@ -5,15 +5,17 @@ import { cn } from '@/libs/utils';
 type TitleProps = {
   title: string;
   className?: string;
+  as?: 'h1' | 'h2';
 };
 
 export default function SectionTitle({
   title,
   className,
+  as: Tag = 'h2',
 }: Readonly<TitleProps>) {
   return (
-    <h2 className={cn('relative pb-8 text-4xl font-bold', className)}>
+    <Tag className={cn('relative pb-8 text-4xl font-bold', className)}>
       {title}
-    </h2>
+    </Tag>
   );
 }

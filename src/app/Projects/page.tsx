@@ -66,7 +66,7 @@ export default function ProjectsPage() {
     name: 'Fernando Kawano - Projects Portfolio',
     description:
       'Portfolio of frontend development projects by Fernando Kawano including React applications, TypeScript implementations, and modern web solutions.',
-    url: `${process.env.NEXT_PUBLIC_SITE_URL || 'https://fernando-kawano-ivory.vercel.app/'}/Projects`,
+    url: `${(process.env.NEXT_PUBLIC_SITE_URL || 'https://fernando-kawano-ivory.vercel.app').replace(/\/$/, '')}/Projects`,
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: projects.map((project, index) => ({
@@ -92,7 +92,7 @@ export default function ProjectsPage() {
           <div className="mx-auto max-w-6xl">
             {/* Header */}
             <div className="mb-8">
-              <Title title={t('projects.title')} />
+              <Title title={t('projects.title')} as="h1" />
               <p className="text-lg text-zinc-500">{t('projects.subtitle')}</p>
             </div>
 
