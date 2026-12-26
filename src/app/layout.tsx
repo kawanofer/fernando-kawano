@@ -9,6 +9,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 import { AppRouterCacheProvider } from '@mui/material-nextjs/v14-appRouter';
 
 import { SkipLink } from '@/components/Accessibility';
+import MuiThemeProvider from '@/components/Theme';
 
 import './globals.css';
 
@@ -113,14 +114,16 @@ export default function RootLayout({
         <SkipLink href="#navigation">Skip to navigation</SkipLink>
 
         <AppRouterCacheProvider>
-          <main
-            id="main-content"
-            className="overflow-hidden font-normal sm:px-16 xl:px-40"
-          >
-            {children}
-            <Analytics />
-            <SpeedInsights />
-          </main>
+          <MuiThemeProvider>
+            <main
+              id="main-content"
+              className="overflow-hidden font-normal sm:px-16 xl:px-40"
+            >
+              {children}
+              <Analytics />
+              <SpeedInsights />
+            </main>
+          </MuiThemeProvider>
         </AppRouterCacheProvider>
       </body>
       <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID || ''} />

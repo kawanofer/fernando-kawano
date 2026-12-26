@@ -18,7 +18,7 @@ export default function Loading() {
           Loading Portfolio
         </h2>
 
-        <p className="text-sm text-zinc-400">
+        <p className="text-secondary text-sm">
           Please wait while we prepare the experience…
         </p>
 

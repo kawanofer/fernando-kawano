@@ -96,11 +96,11 @@ export default function Error({ error, reset }: ErrorProps) {
         {/* Error Details (Development Only) */}
         {process.env.NODE_ENV === 'development' && (
           <details className="mb-6 text-left">
-            <summary className="mb-2 flex cursor-pointer items-center gap-2 text-sm text-zinc-500 hover:text-zinc-300">
+            <summary className="text-secondary hover:text-text mb-2 flex cursor-pointer items-center gap-2 text-sm">
               <FaBug aria-hidden="true" />
               Technical Details
             </summary>
-            <div className="bg-background-2 max-h-32 overflow-auto rounded-lg p-4 text-xs text-zinc-300">
+            <div className="bg-background-2 text-secondary max-h-32 overflow-auto rounded-lg p-4 text-xs">
               <strong>Error:</strong> {error.name}
               <br />
               <strong>Message:</strong> {error.message}
@@ -167,7 +167,7 @@ export default function Error({ error, reset }: ErrorProps) {
 
         {/* Error ID for Support */}
         {error.digest && (
-          <div className="mt-4 text-xs text-zinc-600">
+          <div className="text-secondary mt-4 text-xs">
             <span>Error ID: {error.digest}</span>
           </div>
         )}

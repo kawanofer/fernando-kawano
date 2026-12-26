@@ -53,7 +53,8 @@ export default function ProjectsLayout({
   children: React.ReactNode;
 }) {
   const baseUrl = (
-    process.env.NEXT_PUBLIC_SITE_URL || 'https://fernando-kawano-ivory.vercel.app'
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    'https://fernando-kawano-ivory.vercel.app'
   ).replace(/\/$/, '');
 
   const projectsStructuredData = {

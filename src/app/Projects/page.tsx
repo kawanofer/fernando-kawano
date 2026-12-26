@@ -26,10 +26,10 @@ import { useTranslation } from '@/libs/translations';
 // Dynamic import for Carousel component (heavy with image processing)
 const Carousel = dynamic(() => import('@/components/Layout/Carousel'), {
   loading: () => (
-    <div className="flex h-64 items-center justify-center rounded-lg bg-gray-100">
+    <div className="bg-card flex h-64 items-center justify-center rounded-lg">
       <div className="text-center">
         <div className="border-primary mx-auto h-8 w-8 animate-spin rounded-full border-b-2"></div>
-        <p className="mt-2 text-sm text-gray-600">Loading images…</p>
+        <p className="text-secondary mt-2 text-sm">Loading images…</p>
       </div>
     </div>
   ),
@@ -67,7 +67,7 @@ export default function ProjectsPage() {
             {/* Header */}
             <div className="mb-8">
               <Title title={t('projects.title')} as="h1" />
-              <p className="text-lg text-zinc-500">{t('projects.subtitle')}</p>
+              <p className="text-secondary text-lg">{t('projects.subtitle')}</p>
             </div>
 
             {/* Projects List */}
@@ -93,7 +93,7 @@ export default function ProjectsPage() {
                       <div className="mb-6">
                         <div className="mb-3 flex items-start justify-between">
                           <div>
-                            <h2 className="mb-2 text-2xl font-bold text-gray-900">
+                            <h2 className="text-text mb-2 text-2xl font-bold">
                               {project.title}
                             </h2>
                             <div className="flex gap-2">
@@ -124,17 +124,17 @@ export default function ProjectsPage() {
 
                       {/* Description */}
                       <div className="mb-6">
-                        <h3 className="mb-3 text-lg font-semibold text-gray-800">
+                        <h3 className="text-text mb-3 text-lg font-semibold">
                           {t('projects.description')}
                         </h3>
-                        <p className="text-base leading-relaxed text-gray-700">
+                        <p className="text-secondary text-base leading-relaxed">
                           {project.description}
                         </p>
                       </div>
 
                       {/* Technologies */}
                       <div className="mb-6">
-                        <h3 className="mb-3 text-lg font-semibold text-gray-800">
+                        <h3 className="text-text mb-3 text-lg font-semibold">
                           {t('projects.technologies')}
                         </h3>
                         <div className="flex flex-wrap gap-2">
@@ -147,7 +147,7 @@ export default function ProjectsPage() {
                               sx={{
                                 fontSize: '0.875rem',
                                 '&:hover': {
-                                  backgroundColor: 'rgba(25, 118, 210, 0.08)',
+                                  backgroundColor: 'action.hover',
                                   borderColor: 'primary.main',
                                 },
                               }}

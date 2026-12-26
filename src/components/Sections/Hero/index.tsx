@@ -73,10 +73,10 @@ export default function Hero() {
               </span>
             </span>
           </h1>
-          <p className="pt-2 text-xl font-thin text-zinc-400 sm:text-2xl">
+          <p className="text-secondary pt-2 text-xl font-thin sm:text-2xl">
             {t('hero.title')}
           </p>
-          <p className="flex justify-center pt-2 text-base font-thin text-zinc-400 sm:text-lg lg:justify-start">
+          <p className="text-secondary flex justify-center pt-2 text-base font-thin sm:text-lg lg:justify-start">
             {t('hero.location')}
           </p>
         </header>

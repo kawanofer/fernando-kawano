@@ -30,7 +30,7 @@ export default function LanguageSwitcher() {
           height={20}
           className="rounded-sm"
         />
-        <span className="text-sm font-medium text-zinc-400">EN</span>
+        <span className="text-secondary text-sm font-medium">EN</span>
       </button>
 
       <button
@@ -48,7 +48,7 @@ export default function LanguageSwitcher() {
           height={20}
           className="rounded-sm"
         />
-        <span className="text-sm font-medium text-zinc-400">PT</span>
+        <span className="text-secondary text-sm font-medium">PT</span>
       </button>
     </div>
   );

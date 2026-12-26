@@ -96,7 +96,7 @@ export default function MobileMenu({ menu }: Readonly<{ menu: MenuProps[] }>) {
 
                 {/* Language Switcher */}
                 <div className="mt-6 border-t border-zinc-700 pt-4">
-                  <p className="mb-3 text-sm text-zinc-400">
+                  <p className="text-secondary mb-3 text-sm">
                     Language / Idioma
                   </p>
                   <LanguageSwitcher />

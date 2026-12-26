@@ -273,11 +273,11 @@ describe('LanguageSwitcher', () => {
     const englishText = screen.getByText('EN');
     const portugueseText = screen.getByText('PT');
 
-    expect(englishText).toHaveClass('text-sm', 'font-medium', 'text-zinc-400');
+    expect(englishText).toHaveClass('text-sm', 'font-medium', 'text-secondary');
     expect(portugueseText).toHaveClass(
       'text-sm',
       'font-medium',
-      'text-zinc-400'
+      'text-secondary'
     );
   });
 
