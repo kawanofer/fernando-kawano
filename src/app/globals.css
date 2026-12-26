@@ -108,6 +108,53 @@
   }
 }
 
+@property --glow-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.glow-button {
+  position: relative;
+  border-radius: 0.375rem;
+  padding: 2px;
+  isolation: isolate;
+}
+
+.glow-button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--glow-angle),
+    transparent 0deg,
+    transparent 270deg,
+    var(--color-cta) 315deg,
+    var(--color-tertiary) 345deg,
+    transparent 360deg
+  );
+  animation: glow-rotate 2.5s linear infinite;
+}
+
+.glow-button > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes glow-rotate {
+  to {
+    --glow-angle: 360deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow-button::before {
+    animation: none;
+  }
+}
+
 @layer components {
   .img {
     object-fit: cover;

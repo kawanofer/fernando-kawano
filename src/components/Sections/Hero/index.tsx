@@ -82,14 +82,16 @@ export default function Hero() {
         </header>
 
         <div className="flex flex-wrap justify-center gap-3 lg:justify-start">
-          <Button
-            icon={FaCloudDownloadAlt}
-            onClick={handleOpenCV}
-            className="!bg-cta hover:!bg-cta/90 focus-visible:!ring-cta flex w-48 items-center gap-3"
-            aria-label={`${t('hero.downloadCV')} ${t('hero.downloadCV.ariaSuffix')}`}
-          >
-            {t('hero.downloadCV')}
-          </Button>
+          <div className="glow-button">
+            <Button
+              icon={FaCloudDownloadAlt}
+              onClick={handleOpenCV}
+              className="!bg-cta hover:!bg-cta/90 focus-visible:!ring-cta flex w-48 items-center gap-3"
+              aria-label={`${t('hero.downloadCV')} ${t('hero.downloadCV.ariaSuffix')}`}
+            >
+              {t('hero.downloadCV')}
+            </Button>
+          </div>
           <Link
             href="/#contact"
             className="border-cta hover:bg-cta focus-visible:ring-cta flex w-48 items-center justify-center rounded-md border px-4 py-2 text-white transition-colors focus-visible:ring-2 focus-visible:outline-none"
