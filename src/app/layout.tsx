@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: '%s | Fernando Kawano',
   },
   description:
-    'Senior Frontend Engineer with 10+ years delivering scalable, user-focused digital products. Deep expertise in React, TypeScript, Next.js, Redux, Node.js, and NestJS. Based in Curitiba, Brazil.',
+    'Senior Frontend Engineer with 10+ years building scalable, user-focused products with React, TypeScript, Next.js, Redux and Node.js. Based in Curitiba, Brazil.',
   keywords: [
     'Fernando Kawano',
     'Frontend Engineer',

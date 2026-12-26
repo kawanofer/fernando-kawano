@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Projects - Fernando Kawano',
+  title: {
+    absolute: 'Projects - Fernando Kawano',
+  },
   description:
-    'Explore my portfolio of frontend development projects including React applications, TypeScript implementations, and modern web solutions. See my work with TOTVS Fluig, Germini Loyalty Platform, and Art Explorer.',
+    'Portfolio of frontend development projects by Fernando Kawano: React, TypeScript and Next.js apps including TOTVS Fluig, Germini Loyalty and Art Explorer.',
   keywords: [
     'Fernando Kawano Projects',
     'React Projects',
