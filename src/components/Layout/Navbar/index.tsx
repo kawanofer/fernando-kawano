@@ -103,7 +103,7 @@ export default function Navigation() {
                   aria-current={isActive ? 'page' : undefined}
                   className={`focus-visible:ring-tertiary inline-flex items-center rounded-full px-3 py-1 text-sm transition-colors duration-200 focus-visible:ring-2 focus-visible:outline-none ${
                     isActive
-                      ? 'bg-card text-tertiary font-medium'
+                      ? 'text-text font-bold'
                       : 'text-secondary hover:text-text'
                   }`}
                 >
