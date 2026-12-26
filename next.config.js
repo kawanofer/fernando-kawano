@@ -26,6 +26,17 @@ const nextConfig = {
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
 
+  // Redirect the conventional lowercase path to the real route casing
+  async redirects() {
+    return [
+      {
+        source: '/projects',
+        destination: '/Projects',
+        permanent: true,
+      },
+    ];
+  },
+
   // Security headers and CSP
   async headers() {
     return [

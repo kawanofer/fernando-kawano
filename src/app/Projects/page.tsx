@@ -17,7 +17,6 @@ import {
 } from '@mui/material';
 
 import Layout from '@/components/Layout';
-import { StructuredData } from '@/components/SEO';
 import { Title } from '@/components/UI';
 import { Section } from '@/components/UI/Section';
 
@@ -60,33 +59,8 @@ export default function ProjectsPage() {
     }
   };
 
-  const projectsStructuredData = {
-    '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    name: 'Fernando Kawano - Projects Portfolio',
-    description:
-      'Portfolio of frontend development projects by Fernando Kawano including React applications, TypeScript implementations, and modern web solutions.',
-    url: `${(process.env.NEXT_PUBLIC_SITE_URL || 'https://fernando-kawano-ivory.vercel.app').replace(/\/$/, '')}/Projects`,
-    mainEntity: {
-      '@type': 'ItemList',
-      itemListElement: projects.map((project, index) => ({
-        '@type': 'CreativeWork',
-        position: index + 1,
-        name: project.title,
-        description: project.description,
-        url: project.website || project.githubProjectFrontend,
-        programmingLanguage: project.technologies,
-        creator: {
-          '@type': 'Person',
-          name: 'Fernando Kawano',
-        },
-      })),
-    },
-  };
-
   return (
     <>
-      <StructuredData data={projectsStructuredData} />
       <Layout>
         <Section>
           <div className="mx-auto max-w-6xl">

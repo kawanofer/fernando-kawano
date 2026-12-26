@@ -1,5 +1,10 @@
 import type { Metadata } from 'next';
 
+import { StructuredData } from '@/components/SEO';
+
+import { projectsData } from '@/libs/projects';
+import { t } from '@/libs/translations-data';
+
 export const metadata: Metadata = {
   title: {
     absolute: 'Projects - Fernando Kawano',
@@ -47,5 +52,38 @@ export default function ProjectsLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return <>{children}</>;
+  const baseUrl = (
+    process.env.NEXT_PUBLIC_SITE_URL || 'https://fernando-kawano-ivory.vercel.app'
+  ).replace(/\/$/, '');
+
+  const projectsStructuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Fernando Kawano - Projects Portfolio',
+    description:
+      'Portfolio of frontend development projects by Fernando Kawano including React applications, TypeScript implementations, and modern web solutions.',
+    url: `${baseUrl}/Projects`,
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: projectsData.map((project, index) => ({
+        '@type': 'CreativeWork',
+        position: index + 1,
+        name: project.title,
+        description: t(project.descriptionKey),
+        url: project.website || project.githubProjectFrontend,
+        programmingLanguage: project.technologies,
+        creator: {
+          '@type': 'Person',
+          name: 'Fernando Kawano',
+        },
+      })),
+    },
+  };
+
+  return (
+    <>
+      <StructuredData data={projectsStructuredData} />
+      {children}
+    </>
+  );
 }

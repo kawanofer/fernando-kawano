@@ -1,17 +1,15 @@
-'use client';
-
-import Script from 'next/script';
-
 interface StructuredDataProps {
   data: object;
 }
 
 export default function StructuredData({ data }: StructuredDataProps) {
   return (
-    <Script
-      id="structured-data"
+    <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+      // eslint-disable-next-line react/no-danger
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(data).replace(/</g, '\\u003c'),
+      }}
     />
   );
 }
